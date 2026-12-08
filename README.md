@@ -1,137 +1,125 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://img.shields.io/badge/☁-VELORACLOUDS-080B16?style=for-the-badge&labelColor=080B16](https://img.shields.io/badge/☁-VELORACLOUDS-080B16?style=for-the-badge\&labelColor=080B16)" />
+# ☁️ VELORACLOUDS
 
-# ☁️ VeloraClouds
+### Powering Possibilities in the Cloud
 
-### Powering possibilities in the cloud.
+**Modern Cloud Hosting · Infrastructure · Technology**
 
-**A modern cloud hosting platform built with vision, technology, and purpose.**
+<br>
 
-\<br/>
+<a href="https://veloraclouds.vercel.app">
+  <img src="https://img.shields.io/badge/EXPLORE_WEBSITE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
+</a>
+<a href="https://github.com/aquin-anil/veloraclouds">
+  <img src="https://img.shields.io/badge/GITHUB_REPOSITORY-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
 
-\<a href="[https://veloraclouds.vercel.app](https://veloraclouds.vercel.app)">
-&#x20; \<img src="[https://img.shields.io/badge/EXPLORE%20WEBSITE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE%20WEBSITE-06B6D4?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
-\<a href="[https://github.com/aquin-anil/veloraclouds](https://github.com/aquin-anil/veloraclouds)">
-&#x20; \<img src="[https://img.shields.io/badge/SOURCE%20CODE-18181B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE%20CODE-18181B?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<br><br>
 
-\<br/>\<br/>
+<img src="https://img.shields.io/badge/STATUS-UNDER_DEVELOPMENT-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/LICENSE-PROPRIETARY-DC2626?style=flat-square">
+<img src="https://img.shields.io/badge/OWNER-AQUIN_ANIL-06B6D4?style=flat-square">
 
-\<img src="[https://img.shields.io/badge/STATUS-UNDER%20DEVELOPMENT-8B5CF6?style=flat-square](https://img.shields.io/badge/STATUS-UNDER%20DEVELOPMENT-8B5CF6?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/LICENSE-PROPRIETARY-DC2626?style=flat-square](https://img.shields.io/badge/LICENSE-PROPRIETARY-DC2626?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/OWNER-AQUIN%20ANIL-06B6D4?style=flat-square](https://img.shields.io/badge/OWNER-AQUIN%20ANIL-06B6D4?style=flat-square)" />
-
-\</div>
+</div>
 
 ---
 
-## ✦ About the Project
+## ✦ About VeloraClouds
 
 **VeloraClouds** is an independently developed cloud hosting platform created by **Aquin Anil**.
 
-Designed around a modern cloud infrastructure concept, VeloraClouds aims to deliver a professional, accessible, and intuitive hosting experience.
+Built with a focus on modern technology, professional design, and accessible hosting solutions, VeloraClouds aims to provide a reliable and intuitive cloud hosting experience.
 
-The project reflects a focus on:
+### Our focus
 
-- Modern web experiences
-- Cloud hosting technology
-- Professional interface design
-- User-focused functionality
-- Scalable digital infrastructure
+| ☁️ Cloud Technology | 🎨 Modern Design |
+|:---|:---|
+| Exploring modern hosting infrastructure. | Clean, professional user interfaces. |
+| ⚡ Performance | 🔒 Ownership |
+| Efficient and optimized experiences. | Independently owned intellectual property. |
 
-## ◈ Project Preview
+---
 
-\<div align="center">
+## 🚀 Explore VeloraClouds
 
-### Experience VeloraClouds
+<div align="center">
 
-\<a href="[https://veloraclouds.vercel.app](https://veloraclouds.vercel.app)">   \<img src="[https://img.shields.io/badge/VISIT%20VELORACLOUDS-Open%20Website-0891B2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/VISIT%20VELORACLOUDS-Open%20Website-0891B2?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
+<a href="https://veloraclouds.vercel.app">
+  <img src="https://img.shields.io/badge/VISIT_VELORACLOUDS-Open_Website-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Website">
+</a>
 
-\<br/>\<br/>
+<br>
 
 *Your gateway to modern cloud possibilities.*
 
-\</div>
+</div>
 
 ---
 
-## 🚀 Project Vision
+## 🛠️ Project Details
 
-| Focus               | Description                               |
-| :------------------ | :---------------------------------------- |
-| ☁️ Cloud Technology | Exploring modern hosting infrastructure   |
-| 🎨 User Experience  | Clean and intuitive digital interfaces    |
-| ⚡ Performance       | Focus on efficient web experiences        |
-| 🔒 Ownership        | Independently owned intellectual property |
-| 📈 Development      | Continuous project improvements           |
-
-## 🛠️ Project Information
-
-| Property    | Details                                                    |
-| :---------- | :--------------------------------------------------------- |
-| Project     | VeloraClouds                                               |
-| Category    | Cloud Hosting Platform                                     |
-| Creator     | Aquin Anil                                                 |
-| Development | Independent Project                                        |
-| Website     | [veloraclouds.vercel.app](https://veloraclouds.vercel.app) |
-| Repository  | [GitHub](https://github.com/aquin-anil/veloraclouds)       |
-| Copyright   | © 2026 Aquin Anil                                          |
-| License     | Proprietary – All Rights Reserved                          |
+| Property | Information |
+|:---|:---|
+| Project Name | VeloraClouds |
+| Category | Cloud Hosting Platform |
+| Creator | Aquin Anil |
+| Development | Independent |
+| Website | [veloraclouds.vercel.app](https://veloraclouds.vercel.app) |
+| Repository | [GitHub Repository](https://github.com/aquin-anil/veloraclouds) |
+| Copyright | © 2026 Aquin Anil |
+| License | All Rights Reserved |
 
 ---
 
-## 👨‍💻 Creator
+## 👨‍💻 Developer
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github.com/aquin-anil.png](https://github.com/aquin-anil.png)" width="110" style="border-radius:50%;" />
+<img src="https://github.com/aquin-anil.png" width="120" alt="Aquin Anil">
 
 ### Aquin Anil
 
-**Independent Developer · Project Creator · Technology Enthusiast**
+**Independent Developer · Project Creator**
 
-Building digital experiences and exploring modern web technologies, cloud infrastructure, and software engineering.
+Exploring modern web development, cloud infrastructure, software engineering, and technology.
 
-\<a href="[https://github.com/aquin-anil](https://github.com/aquin-anil)">
-&#x20; \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://github.com/aquin-anil">
+  <img src="https://img.shields.io/badge/FOLLOW_ON_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
 
-\</div>
+</div>
 
 ---
 
-## 🔐 Intellectual Property & Copyright
+## 🔐 Copyright & License
 
-\<div align="center">
+<div align="center">
 
-### \<img src="[https://img.shields.io/badge/PROPRIETARY-ALL%20RIGHTS%20RESERVED-DC2626?style=for-the-badge](https://img.shields.io/badge/PROPRIETARY-ALL%20RIGHTS%20RESERVED-DC2626?style=for-the-badge)" />
+<img src="https://img.shields.io/badge/PROPRIETARY-ALL_RIGHTS_RESERVED-DC2626?style=for-the-badge" alt="All Rights Reserved">
 
 **Copyright © 2026 Aquin Anil. All Rights Reserved.**
 
-\</div>
+</div>
 
-VeloraClouds is proprietary software and intellectual property owned by **Aquin Anil**.
+VeloraClouds is proprietary software owned by **Aquin Anil**.
 
-Unless explicitly authorized in writing by the copyright owner, no permission is granted to:
+Without prior written permission from the copyright owner, you may not:
 
 - Copy or reproduce the source code.
-- Modify, adapt, or create derivative versions.
-- Redistribute, republish, or sublicense the project.
-- Sell, resell, or commercially exploit the project.
-- Reuse project branding, logos, graphics, or proprietary assets.
-- Claim ownership or authorship of the original project.
+- Modify or create derivative works.
+- Redistribute or republish the project.
+- Sell, resell, or commercially exploit the software.
+- Reuse proprietary branding, logos, or assets.
+- Claim the project or its original work as your own.
 
-**No MIT, Apache, GPL, or other open-source license is granted.**
+No general permission to use, modify, or redistribute this software is granted.
 
-For licensing inquiries or authorized commercial use, contact the repository owner.
-
-*This notice applies to the extent permitted by applicable law. Public GitHub availability does not itself grant a general license to reuse the software.*
+For licensing inquiries, contact the repository owner.
 
 ---
 
-\<div align="center">
+<div align="center">
 
 # ☁️ VeloraClouds
 
@@ -141,12 +129,12 @@ For licensing inquiries or authorized commercial use, contact the repository own
 
 [Website](https://veloraclouds.vercel.app) · [GitHub](https://github.com/aquin-anil/veloraclouds) · [Developer](https://github.com/aquin-anil)
 
-\<br/>
+<br>
 
-\<img src="[https://img.shields.io/badge/POWERING-POSSIBILITIES-06B6D4?style=for-the-badge&labelColor=080B16](https://img.shields.io/badge/POWERING-POSSIBILITIES-06B6D4?style=for-the-badge\&labelColor=080B16)" />
+<img src="https://img.shields.io/badge/POWERING_POSSIBILITIES-06B6D4?style=for-the-badge&labelColor=080B16" alt="Powering Possibilities">
 
-\<br/>\<br/>
+<br><br>
 
-\<sub>© 2026 VeloraClouds. All Rights Reserved.\</sub>
+<sub>© 2026 VeloraClouds. All Rights Reserved.</sub>
 
-\</div>
+</div>
