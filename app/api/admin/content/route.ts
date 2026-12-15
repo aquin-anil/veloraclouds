@@ -21,7 +21,7 @@ export async function GET() {
   const r = await fetch(`${c.url}/rest/v1/site_content?id=eq.main&select=content,updated_at`, { headers: { apikey: c.key, Authorization: `Bearer ${c.key}` }, cache: "no-store" });
   if (!r.ok) return NextResponse.json({ error: "Could not load content. Run supabase/schema.sql." }, { status: 500 });
   const rows = await r.json();
-  return NextResponse.json({ content: rows[0]?.content ?? defaults, updatedAt: rows[0]?.updated_at ?? null });
+  return NextResponse.json({ content: { ...defaults, ...(rows[0]?.content ?? {}) }, updatedAt: rows[0]?.updated_at ?? null });
 }
 export async function PUT(request: Request) {
   const c = await credentials();
