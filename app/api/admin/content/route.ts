@@ -2,13 +2,10 @@ import { NextResponse } from "next/server";
 import { getAdminSession } from "@/lib/admin-auth";
 export const runtime = "nodejs";
 const defaults = {
-  general: { siteName: "VeloraClouds", tagline: "Hosting built for what you run.", websiteUrl: "https://veloraclouds.vercel.app", contactEmail: "info@veloraclouds.vercel.app", discordUrl: "https://discord.gg/HuFP5PXd9", clientUrl: "https://client.veloraclouds.vercel.app", gamePanelUrl: "https://panel.veloraclouds.vercel.app", statusUrl: "https://status.veloraclouds.vercel.app" },
-  homepage: { announcement: "", heroTitle: "Hosting without the headache.", heroDescription: "Game servers, VPS and cloud hosting.", primaryButtonText: "Explore plans", primaryButtonUrl: "/pricing/", secondaryButtonText: "Join Discord", secondaryButtonUrl: "https://discord.gg/HuFP5PXd9" },
-  navigation: { headerLinks: [], footerColumns: [] }, products: { services: [], games: [], upcomingGames: [] },
-  pricing: { gamePlans: [], vpsPlans: [], rdpPlans: [], dedicatedPlans: [], webPlans: [], botPlans: [] },
-  pages: { about: {}, contact: {}, infrastructure: {}, legal: {} }, locations: [], faqs: [], team: [],
-  seo: { title: "VeloraClouds | Game server, VPS and cloud hosting", description: "", keywords: [] },
-  appearance: { accentColor: "#a78bfa", backgroundColor: "#0b0b12", font: "Geist", announcementEnabled: false }
+  general: { siteName: "VeloraClouds", tagline: "Hosting built for what you run.", websiteUrl: "https://veloraclouds.vercel.app", contactEmail: "info@veloraclouds.vercel.app" },
+  links: { discord: "https://discord.gg/HuFP5PXd9", client: "https://client.veloraclouds.vercel.app", gamePanel: "https://panel.veloraclouds.vercel.app", status: "https://status.veloraclouds.vercel.app", custom: [] },
+  homepage: { announcementEnabled: false, announcement: "", heroTitle: "Servers you can stop thinking about.", heroDescription: "Hosting on AMD EPYC and Intel Xeon hardware with NVMe storage and built-in DDoS mitigation.", buttonText: "See all pricing", buttonUrl: "/pricing/" },
+  plans: [],
 };
 async function credentials() {
   if (!await getAdminSession()) return null;
@@ -20,8 +17,8 @@ export async function GET() {
   if (!c) return NextResponse.json({ error: "Unauthorized or database not configured." }, { status: 401 });
   const r = await fetch(`${c.url}/rest/v1/site_content?id=eq.main&select=content,updated_at`, { headers: { apikey: c.key, Authorization: `Bearer ${c.key}` }, cache: "no-store" });
   if (!r.ok) return NextResponse.json({ error: "Could not load content. Run supabase/schema.sql." }, { status: 500 });
-  const rows = await r.json();
-  return NextResponse.json({ content: { ...defaults, ...(rows[0]?.content ?? {}) }, updatedAt: rows[0]?.updated_at ?? null });
+  const rows = await r.json(), stored = rows[0]?.content ?? {};
+  return NextResponse.json({ content: { ...defaults, ...stored, general: { ...defaults.general, ...stored.general }, links: { ...defaults.links, ...stored.links }, homepage: { ...defaults.homepage, ...stored.homepage }, plans: Array.isArray(stored.plans) ? stored.plans : defaults.plans }, updatedAt: rows[0]?.updated_at ?? null });
 }
 export async function PUT(request: Request) {
   const c = await credentials();
